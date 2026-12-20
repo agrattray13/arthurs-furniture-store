@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Contact Customer Care | Arthur’s Furniture Store</title>
+        <meta name="description" content="Contact Arthur’s Furniture Store for help with dimensions, orders, delivery and returns.">
+        <link href="tailwind_theme/tailwind.css" rel="stylesheet">
+    </head>
+    <body class="bg-house-50 text-house-900 font-sans [&_button]:cursor-pointer [&_button]:min-w-6">
+        <a href="#main" class="sr-only focus:not-sr-only">Skip to content</a>
+        <header class="bg-house-900 border-b border-house-400 flex flex-wrap gap-4 items-center justify-between px-[5%] py-4 text-house-50">
+            <a href="index.html" class="text-center"><span class="block font-serif text-3xl md:text-4xl tracking-tight">Arthur’s</span><span class="block text-[9px] tracking-[.34em] uppercase">Furniture</span></a>
+            <nav class="flex max-md:order-last max-md:w-full justify-between md:gap-10 text-sm">
+                <a class="hover:underline underline-offset-8 decoration-house-400" href="index.html">Home</a><a class="hover:underline underline-offset-8 decoration-house-400" href="shop.html">Shop</a><a class="hover:underline underline-offset-8 decoration-house-400" href="about.html">About Us</a><a class="decoration-house-400 hover:underline text-house-300 underline underline-offset-8" href="contact.html" aria-current="page">Contact Us</a>
+            </nav>
+            <div class="flex items-center gap-4 md:gap-6">
+                <button data-open="Search" aria-label="Search"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M17 17l5 5M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0"/>
+                    </svg></button><button data-open="Account" aria-label="Account"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M16 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4 21a8 8 0 0 1 16 0"/>
+                    </svg></button><a href="shop.html?saved=1" aria-label="Wishlist"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 21 3 12C-3 4 7 0 12 6C17 0 27 4 21 12Z"/>
+                    </svg></a><button class="relative" data-open="Cart" aria-label="Shopping cart"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M4 7h16l1 15H3ZM8 9V6a4 4 0 1 1 8 0v3"/>
+                    </svg><span data-count class="-right-2 -top-2 absolute bg-house-300 rounded-full size-4 text-[10px] text-house-900">0</span></button>
+            </div>
+        </header>
+        <main id="main">
+            <section class="bg-house-100 gap-12 grid md:grid-cols-2 md:py-20 px-[5%] py-14">
+                <div>
+                    <p class="font-medium text-house-700 text-xs tracking-[.22em] uppercase">Customer care</p>
+                    <h1 class="font-serif md:text-5xl my-6 text-4xl text-house-800 tracking-tight">Contact Us</h1>
+                    <p>Ask about finishes, delivery or an existing order. Include your order reference if available. Our team will reply by email.</p>
+                    <h2 class="font-serif mb-6 mt-12 text-3xl text-house-700">Common questions</h2>
+                    <details class="border-t border-house-200 py-5">
+                        <summary class="cursor-pointer">Will it fit through my doorway?</summary>
+                        <p class="mt-3">Measure the narrowest point of your route, including stairs and turns. Ask us for packed dimensions before ordering.</p>
+                    </details>
+                    <details class="border-t border-house-200 py-5">
+                        <summary class="cursor-pointer">Can you deliver to my area?</summary>
+                        <p class="mt-3">Send your postal code and the piece you are considering so we can check delivery options.</p>
+                    </details>
+                    <details class="border-t border-house-200 py-5">
+                        <summary class="cursor-pointer">How do I request a return?</summary>
+                        <p class="mt-3">Send your order reference and the item name here for eligibility and return instructions.</p>
+                    </details>
+                </div>
+                <form class="bg-white border-house-400 border-t-4 p-7 shadow-md space-y-5" method="post">
+                    <label class="block">Full name<input required class="border border-house-400 p-3 w-full" name="name"></label><label class="block">Email<input class="border border-house-400 p-3 w-full" name="email" type="email" required aria-label="Email address" placeholder="Email address"></label><label class="block">Subject<input required class="border border-house-400 p-3 w-full" name="subject"></label><label class="block">Message<textarea required name="message" rows="5" class="border border-house-400 p-3 w-full"></textarea></label><button class="inline-flex items-center justify-center gap-6 bg-house-900 text-house-50 px-6 py-4 text-sm hover:bg-house-700">Send inquiry →</button>
+                </form>
+            </section>
+        </main>
+        <footer class="bg-house-900 border-house-400 border-t flex flex-wrap gap-8 items-center justify-between px-[5%] py-12 text-house-50">
+            <a href="index.html" class="text-center"><span class="block font-serif text-3xl md:text-4xl tracking-tight">Arthur’s</span><span class="block text-[9px] tracking-[.34em] uppercase">Furniture</span></a>
+            <nav aria-label="Footer" class="flex flex-wrap gap-5 text-sm">
+                <a class="hover:underline underline-offset-8 decoration-house-400" href="index.html">Home</a><a class="hover:underline underline-offset-8 decoration-house-400" href="shop.html">Shop</a><a class="hover:underline underline-offset-8 decoration-house-400" href="about.html">About Us</a><a class="hover:underline underline-offset-8 decoration-house-400" href="contact.html">Contact Us</a>
+            </nav>
+            <small>© 2026 Arthur’s Furniture Store</small>
+        </footer>
+        <dialog class="m-auto w-110 max-w-[94vw] p-7 bg-house-50 text-house-900 backdrop:bg-black/50">
+            <button class="float-right text-3xl" aria-label="Close" data-close>×</button>
+            <h2 class="font-serif text-3xl mb-6"></h2>
+            <div data-panel></div>
+        </dialog>
+        <script defer src="store.js"></script>
+    </body>
+</html>

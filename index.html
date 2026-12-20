@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <title>Luxury Furniture for Modern Homes | Arthur’s Furniture Store</title>
+        <meta name="description" content="Tour six rooms and explore Arthur’s signature furniture, from curved bouclé sofas to sculptural walnut tables.">
+        <link href="tailwind_theme/tailwind.css" rel="stylesheet" type="text/css">
+    </head>
+    <body class="bg-house-50 text-house-900 font-sans [&_button]:cursor-pointer [&_button]:min-w-6">
+        <a href="#main" class="sr-only focus:not-sr-only">Skip to content</a>
+        <header class="bg-house-900 border-b border-house-400 flex flex-wrap gap-4 items-center justify-between px-[5%] py-4 text-house-50">
+            <a href="index.html" class="text-center"><span class="block font-serif text-3xl md:text-4xl tracking-tight">Arthur’s</span><span class="block text-[9px] tracking-[.34em] uppercase">Furniture</span></a>
+            <nav class="flex max-md:order-last max-md:w-full justify-between md:gap-10 text-sm">
+                <a class="decoration-house-400 hover:underline text-house-300 underline underline-offset-8" href="index.html" aria-current="page">Home</a><a class="hover:underline underline-offset-8 decoration-house-400" href="shop.html">Shop</a><a class="hover:underline underline-offset-8 decoration-house-400" href="about.html">About Us</a><a class="hover:underline underline-offset-8 decoration-house-400" href="contact.html">Contact Us</a>
+            </nav>
+            <div class="flex items-center gap-4 md:gap-6">
+                <button data-open="Search" aria-label="Search"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M17 17l5 5M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0"/>
+                    </svg></button><button data-open="Account" aria-label="Account"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M16 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4 21a8 8 0 0 1 16 0"/>
+                    </svg></button><a href="shop.html?saved=1" aria-label="Wishlist"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 21 3 12C-3 4 7 0 12 6C17 0 27 4 21 12Z"/>
+                    </svg></a><button class="relative" data-open="Cart" aria-label="Shopping cart"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M4 7h16l1 15H3ZM8 9V6a4 4 0 1 1 8 0v3"/>
+                    </svg><span data-count class="-right-2 -top-2 absolute bg-house-300 rounded-full size-4 text-[10px] text-house-900">0</span></button>
+            </div>
+        </header>
+        <main id="main">
+            <section class="relative isolate overflow-hidden flex items-center min-h-[560px] md:min-h-[clamp(560px,46vw,840px)] px-[6%] text-house-50">
+                <img data-hero src="generated_images/villa.png" fetchpriority="high" alt="Ivory Alba sofa in a sunlit walnut and travertine living room" class="absolute inset-0 -z-20 size-full object-cover object-[62%_center]">
+                <div class="absolute inset-0 -z-10 bg-linear-to-r from-black/75 via-black/35 to-transparent max-md:bg-black/25"></div>
+                <div class="py-24">
+                    <p class="uppercase tracking-[.22em] text-xs font-medium flex items-center gap-4"><span class="w-12 h-px bg-house-400"></span>The Signature Collection</p>
+                    <h1 class="my-7 font-serif text-[clamp(2.4rem,5.35vw,7rem)] leading-[1.04] tracking-[-.045em]">Exceptional Furniture.<br><em>Extraordinary Living.</em></h1>
+                    <a class="inline-flex gap-8 items-center bg-house-50 text-house-900 px-7 py-4 text-sm hover:bg-house-200" href="shop.html">Shop Collection <span aria-hidden="true">⟶</span></a>
+                </div>
+                <div class="absolute bottom-7 left-[6%] flex items-center gap-4 text-sm">
+                    <button data-step="-1" aria-label="Previous room" class="size-10 rounded-full border border-white/60">←</button><button data-step="1" aria-label="Next room" class="size-10 rounded-full border border-white/60">→</button><span data-slide aria-live="polite">01</span><span class="w-16 h-px bg-white/60"></span>03
+                </div>
+                <a data-feature href="shop.html?room=0" class="absolute right-[5%] bottom-9 underline underline-offset-8 text-sm max-sm:hidden">Alba Sofa ↗</a>
+            </section>
+            <section class="px-[5%] py-14 md:py-20" id="rooms">
+                <div class="flex items-end justify-between gap-3">
+                    <h2 class="font-serif md:text-5xl text-4xl text-house-800 tracking-tight"><span aria-hidden="true" class="block w-12 h-px bg-house-500 mb-5"></span>Shop by Room</h2>
+                    <a class="text-sm underline underline-offset-8" href="shop.html">View all furniture ↗</a>
+                </div>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+                    <a href="shop.html?room=0" class="group relative"><span class="block overflow-hidden aspect-square"><img loading="lazy" alt="Alba Sofa" src="generated_images/rooms.png" class="w-[300%] max-w-none relative left-0  scale-[1.005] motion-safe:transition-transform duration-700 group-hover:scale-105"></span><span class="absolute inset-x-0 bottom-0 bg-linear-to-t from-black/75 to-transparent pt-16 p-6 font-serif text-white text-3xl">Living Room <span class="float-right">↗</span></span></a><a href="shop.html?room=1" class="group relative"><span class="block overflow-hidden aspect-square"><img loading="lazy" alt="Orso Dining Table" src="generated_images/rooms.png" class="w-[300%] max-w-none relative -left-full  scale-[1.005] motion-safe:transition-transform duration-700 group-hover:scale-105"></span><span class="absolute inset-x-0 bottom-0 bg-linear-to-t from-black/75 to-transparent pt-16 p-6 font-serif text-white text-3xl">Dining Room <span class="float-right">↗</span></span></a><a href="shop.html?room=2" class="group relative"><span class="block overflow-hidden aspect-square"><img loading="lazy" alt="Luna Bed" src="generated_images/rooms.png" class="w-[300%] max-w-none relative -left-[200%]  scale-[1.005] motion-safe:transition-transform duration-700 group-hover:scale-105"></span><span class="absolute inset-x-0 bottom-0 bg-linear-to-t from-black/75 to-transparent pt-16 p-6 font-serif text-white text-3xl">Bedroom <span class="float-right">↗</span></span></a><a href="shop.html?room=3" class="group relative"><span class="block overflow-hidden aspect-square"><img loading="lazy" alt="Linea Desk" src="generated_images/rooms.png" class="w-[300%] max-w-none relative left-0 -top-full scale-[1.005] motion-safe:transition-transform duration-700 group-hover:scale-105"></span><span class="absolute inset-x-0 bottom-0 bg-linear-to-t from-black/75 to-transparent pt-16 p-6 font-serif text-white text-3xl">Home Office <span class="float-right">↗</span></span></a><a href="shop.html?room=4" class="group relative"><span class="block overflow-hidden aspect-square"><img loading="lazy" alt="Terra Lounge Chair" src="generated_images/rooms.png" class="w-[300%] max-w-none relative -left-full -top-full scale-[1.005] motion-safe:transition-transform duration-700 group-hover:scale-105"></span><span class="absolute inset-x-0 bottom-0 bg-linear-to-t from-black/75 to-transparent pt-16 p-6 font-serif text-white text-3xl">Outdoor <span class="float-right">↗</span></span></a><a href="shop.html?room=5" class="group relative"><span class="block overflow-hidden aspect-square"><img loading="lazy" alt="Onda Vase" src="generated_images/rooms.png" class="w-[300%] max-w-none relative -left-[200%] -top-full scale-[1.005] motion-safe:transition-transform duration-700 group-hover:scale-105"></span><span class="absolute inset-x-0 bottom-0 bg-linear-to-t from-black/75 to-transparent pt-16 p-6 font-serif text-white text-3xl">Home Décor <span class="float-right">↗</span></span></a>
+                </div>
+            </section>
+            <section class="px-[5%] py-14 md:py-20 bg-house-100">
+                <h2 class="font-serif md:text-5xl text-4xl text-house-800 tracking-tight"><span aria-hidden="true" class="block w-12 h-px bg-house-500 mb-5"></span>Best Sellers</h2>
+                <div class="gap-x-7 gap-y-10 grid lg:grid-cols-3 mt-8 sm:grid-cols-2">
+                    <article data-item="0" class="[&:not([hidden]):not(.hidden)]:flex [&_h3]:text-house-800 [&_select]:cursor-pointer [&_select]:font-medium [&_select]:tabular-nums bg-white flex-col hover:shadow-lg motion-safe:transition relative ring-1 ring-house-200 shadow-sm">
+                        <button data-save="0" aria-label="Save Alba Sofa" class="absolute right-3 top-3 z-10 bg-house-50 rounded-full p-3 aria-pressed:[&_svg]:fill-current"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 21 3 12C-3 4 7 0 12 6C17 0 27 4 21 12Z"/>
+                            </svg></button>
+                        <div class="group">
+                            <span class="block overflow-hidden aspect-square"><img loading="lazy" alt="Alba Sofa" src="generated_images/rooms.png" class="w-[300%] max-w-none relative left-0  scale-[1.005] motion-safe:transition-transform duration-700 group-hover:scale-105"></span>
+                        </div>
+                        <div class="[&_p]:leading-relaxed [&_select]:mt-auto border-house-400 border-t-2 flex flex-col grow p-6">
+                            <p class="uppercase tracking-[.22em] text-xs font-medium text-house-700">Bouclé · Ivory</p>
+                            <h3 class="font-serif text-3xl my-3">Alba Sofa</h3>
+                            <p class="text-sm text-house-950 min-h-14">A low crescent back wraps around a generous chaise.</p>
+                            <select aria-label="Alba Sofa size and price" class="border-b border-house-200 py-3 w-full mb-4">
+                                <option>96 in — $2890</option>
+                                <option>112 in — $5780</option>
+                            </select><button class="inline-flex items-center justify-center gap-6 bg-house-900 text-house-50 px-6 py-4 text-sm hover:bg-house-700 w-full" data-add="0">Add to Cart</button>
+                        </div>
+                    </article>
+                    <article data-item="1" class="[&:not([hidden]):not(.hidden)]:flex [&_h3]:text-house-800 [&_select]:cursor-pointer [&_select]:font-medium [&_select]:tabular-nums bg-white flex-col hover:shadow-lg motion-safe:transition relative ring-1 ring-house-200 shadow-sm">
+                        <button data-save="1" aria-label="Save Orso Dining Table" class="absolute right-3 top-3 z-10 bg-house-50 rounded-full p-3 aria-pressed:[&_svg]:fill-current"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 21 3 12C-3 4 7 0 12 6C17 0 27 4 21 12Z"/>
+                            </svg></button>
+                        <div class="group">
+                            <span class="block overflow-hidden aspect-square"><img loading="lazy" alt="Orso Dining Table" src="generated_images/rooms.png" class="w-[300%] max-w-none relative -left-full  scale-[1.005] motion-safe:transition-transform duration-700 group-hover:scale-105"></span>
+                        </div>
+                        <div class="[&_p]:leading-relaxed [&_select]:mt-auto border-house-400 border-t-2 flex flex-col grow p-6">
+                            <p class="uppercase tracking-[.22em] text-xs font-medium text-house-700">Walnut · Brown</p>
+                            <h3 class="font-serif text-3xl my-3">Orso Dining Table</h3>
+                            <p class="text-sm text-house-950 min-h-14">An oval top on a broad pedestal leaves room for extra chairs.</p>
+                            <select aria-label="Orso Dining Table size and price" class="border-b border-house-200 py-3 w-full mb-4">
+                                <option>72 in — $1950</option>
+                                <option>84 in — $3900</option>
+                            </select><button class="inline-flex items-center justify-center gap-6 bg-house-900 text-house-50 px-6 py-4 text-sm hover:bg-house-700 w-full" data-add="1">Add to Cart</button>
+                        </div>
+                    </article>
+                    <article data-item="2" class="[&:not([hidden]):not(.hidden)]:flex [&_h3]:text-house-800 [&_select]:cursor-pointer [&_select]:font-medium [&_select]:tabular-nums bg-white flex-col hover:shadow-lg motion-safe:transition relative ring-1 ring-house-200 shadow-sm">
+                        <button data-save="2" aria-label="Save Luna Bed" class="absolute right-3 top-3 z-10 bg-house-50 rounded-full p-3 aria-pressed:[&_svg]:fill-current"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 21 3 12C-3 4 7 0 12 6C17 0 27 4 21 12Z"/>
+                            </svg></button>
+                        <div class="group">
+                            <span class="block overflow-hidden aspect-square"><img loading="lazy" alt="Luna Bed" src="generated_images/rooms.png" class="w-[300%] max-w-none relative -left-[200%]  scale-[1.005] motion-safe:transition-transform duration-700 group-hover:scale-105"></span>
+                        </div>
+                        <div class="[&_p]:leading-relaxed [&_select]:mt-auto border-house-400 border-t-2 flex flex-col grow p-6">
+                            <p class="uppercase tracking-[.22em] text-xs font-medium text-house-700">Bouclé · Ivory</p>
+                            <h3 class="font-serif text-3xl my-3">Luna Bed</h3>
+                            <p class="text-sm text-house-950 min-h-14">A softly padded frame with a curved headboard for reading in bed.</p>
+                            <select aria-label="Luna Bed size and price" class="border-b border-house-200 py-3 w-full mb-4">
+                                <option>Queen — $2190</option>
+                                <option>King — $4380</option>
+                            </select><button class="inline-flex items-center justify-center gap-6 bg-house-900 text-house-50 px-6 py-4 text-sm hover:bg-house-700 w-full" data-add="2">Add to Cart</button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section class="px-[5%] py-14 md:py-20 ">
+                <h2 class="font-serif md:text-5xl text-4xl text-house-800 tracking-tight"><span aria-hidden="true" class="block w-12 h-px bg-house-500 mb-5"></span>New Arrivals</h2>
+                <div class="gap-x-7 gap-y-10 grid lg:grid-cols-3 mt-8 sm:grid-cols-2">
+                    <article data-item="3" class="[&:not([hidden]):not(.hidden)]:flex [&_h3]:text-house-800 [&_select]:cursor-pointer [&_select]:font-medium [&_select]:tabular-nums bg-white flex-col hover:shadow-lg motion-safe:transition relative ring-1 ring-house-200 shadow-sm">
+                        <button data-save="3" aria-label="Save Linea Desk" class="absolute right-3 top-3 z-10 bg-house-50 rounded-full p-3 aria-pressed:[&_svg]:fill-current"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 21 3 12C-3 4 7 0 12 6C17 0 27 4 21 12Z"/>
+                            </svg></button>
+                        <div class="group">
+                            <span class="block overflow-hidden aspect-square"><img loading="lazy" alt="Linea Desk" src="generated_images/rooms.png" class="w-[300%] max-w-none relative left-0 -top-full scale-[1.005] motion-safe:transition-transform duration-700 group-hover:scale-105"></span>
+                        </div>
+                        <div class="[&_p]:leading-relaxed [&_select]:mt-auto border-house-400 border-t-2 flex flex-col grow p-6">
+                            <p class="uppercase tracking-[.22em] text-xs font-medium text-house-700">Walnut · Brown</p>
+                            <h3 class="font-serif text-3xl my-3">Linea Desk</h3>
+                            <p class="text-sm text-house-950 min-h-14">A slim writing surface balanced on sculptural supports.</p>
+                            <select aria-label="Linea Desk size and price" class="border-b border-house-200 py-3 w-full mb-4">
+                                <option>48 in — $1280</option>
+                                <option>60 in — $2560</option>
+                            </select><button class="inline-flex items-center justify-center gap-6 bg-house-900 text-house-50 px-6 py-4 text-sm hover:bg-house-700 w-full" data-add="3">Add to Cart</button>
+                        </div>
+                    </article>
+                    <article data-item="4" class="[&:not([hidden]):not(.hidden)]:flex [&_h3]:text-house-800 [&_select]:cursor-pointer [&_select]:font-medium [&_select]:tabular-nums bg-white flex-col hover:shadow-lg motion-safe:transition relative ring-1 ring-house-200 shadow-sm">
+                        <button data-save="4" aria-label="Save Terra Lounge Chair" class="absolute right-3 top-3 z-10 bg-house-50 rounded-full p-3 aria-pressed:[&_svg]:fill-current"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 21 3 12C-3 4 7 0 12 6C17 0 27 4 21 12Z"/>
+                            </svg></button>
+                        <div class="group">
+                            <span class="block overflow-hidden aspect-square"><img loading="lazy" alt="Terra Lounge Chair" src="generated_images/rooms.png" class="w-[300%] max-w-none relative -left-full -top-full scale-[1.005] motion-safe:transition-transform duration-700 group-hover:scale-105"></span>
+                        </div>
+                        <div class="[&_p]:leading-relaxed [&_select]:mt-auto border-house-400 border-t-2 flex flex-col grow p-6">
+                            <p class="uppercase tracking-[.22em] text-xs font-medium text-house-700">Teak · Honey</p>
+                            <h3 class="font-serif text-3xl my-3">Terra Lounge Chair</h3>
+                            <p class="text-sm text-house-950 min-h-14">An angled timber frame with deep loose cushions.</p>
+                            <select aria-label="Terra Lounge Chair size and price" class="border-b border-house-200 py-3 w-full mb-4">
+                                <option>Single — $890</option>
+                                <option>Pair — $1780</option>
+                            </select><button class="inline-flex items-center justify-center gap-6 bg-house-900 text-house-50 px-6 py-4 text-sm hover:bg-house-700 w-full" data-add="4">Add to Cart</button>
+                        </div>
+                    </article>
+                    <article data-item="5" class="[&:not([hidden]):not(.hidden)]:flex [&_h3]:text-house-800 [&_select]:cursor-pointer [&_select]:font-medium [&_select]:tabular-nums bg-white flex-col hover:shadow-lg motion-safe:transition relative ring-1 ring-house-200 shadow-sm">
+                        <button data-save="5" aria-label="Save Onda Vase" class="absolute right-3 top-3 z-10 bg-house-50 rounded-full p-3 aria-pressed:[&_svg]:fill-current"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 21 3 12C-3 4 7 0 12 6C17 0 27 4 21 12Z"/>
+                            </svg></button>
+                        <div class="group">
+                            <span class="block overflow-hidden aspect-square"><img loading="lazy" alt="Onda Vase" src="generated_images/rooms.png" class="w-[300%] max-w-none relative -left-[200%] -top-full scale-[1.005] motion-safe:transition-transform duration-700 group-hover:scale-105"></span>
+                        </div>
+                        <div class="[&_p]:leading-relaxed [&_select]:mt-auto border-house-400 border-t-2 flex flex-col grow p-6">
+                            <p class="uppercase tracking-[.22em] text-xs font-medium text-house-700">Ceramic · Sand</p>
+                            <h3 class="font-serif text-3xl my-3">Onda Vase</h3>
+                            <p class="text-sm text-house-950 min-h-14">A round speckled vessel with a narrow opening for tall branches.</p>
+                            <select aria-label="Onda Vase size and price" class="border-b border-house-200 py-3 w-full mb-4">
+                                <option>10 in — $145</option>
+                                <option>14 in — $290</option>
+                            </select><button class="inline-flex items-center justify-center gap-6 bg-house-900 text-house-50 px-6 py-4 text-sm hover:bg-house-700 w-full" data-add="5">Add to Cart</button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section class="grid md:grid-cols-2 bg-house-100">
+                <div class="px-[5%] py-14 md:py-20 bg-house-800 text-house-50">
+                    <h2 class="font-serif text-4xl md:text-5xl tracking-tight">Dinner in the round</h2>
+                    <p class="my-6">Make room for one more with the oval Orso table.</p>
+                    <a href="shop.html?room=1" class="underline underline-offset-8">Explore dining ↗</a>
+                </div>
+                <div class="px-[5%] py-14 md:py-20">
+                    <h2 class="font-serif md:text-5xl text-4xl text-house-800 tracking-tight">Letters from Arthur’s</h2>
+                    <p class="my-5">Sign up for room ideas and first looks at new pieces.</p>
+                    <form class="flex" method="post">
+                        <input class="border border-house-400 p-3 w-full" name="email" type="email" required aria-label="Email address" placeholder="Email address"><button class="inline-flex items-center justify-center gap-6 bg-house-900 text-house-50 px-6 py-4 text-sm hover:bg-house-700">Subscribe</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+        <footer class="bg-house-900 border-house-400 border-t flex flex-wrap gap-8 items-center justify-between px-[5%] py-12 text-house-50">
+            <a href="index.html" class="text-center"><span class="block font-serif text-3xl md:text-4xl tracking-tight">Arthur’s</span><span class="block text-[9px] tracking-[.34em] uppercase">Furniture</span></a>
+            <nav aria-label="Footer" class="flex flex-wrap gap-5 text-sm">
+                <a class="hover:underline underline-offset-8 decoration-house-400" href="index.html">Home</a><a class="hover:underline underline-offset-8 decoration-house-400" href="shop.html">Shop</a><a class="hover:underline underline-offset-8 decoration-house-400" href="about.html">About Us</a><a class="hover:underline underline-offset-8 decoration-house-400" href="contact.html">Contact Us</a>
+            </nav>
+            <small>© 2026 Arthur’s Furniture Store</small>
+        </footer>
+        <dialog class="m-auto w-110 max-w-[94vw] p-7 bg-house-50 text-house-900 backdrop:bg-black/50">
+            <button class="float-right text-3xl" aria-label="Close" data-close>×</button>
+            <h2 class="font-serif text-3xl mb-6"></h2>
+            <div data-panel></div>
+        </dialog>
+        <script defer src="store.js"></script>
+    </body>
+</html>
